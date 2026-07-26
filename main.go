@@ -8,6 +8,9 @@ type User struct {
 
 func main() {
 	var user *User = nil
-	// Code bug: accessing nil pointer
-	fmt.Println("User name is:", user.Name)
+	if user != nil {
+		fmt.Println("User name is:", user.Name)
+	} else {
+		fmt.Println("User is nil")
+	}
 }
